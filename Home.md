@@ -3,9 +3,9 @@
 ## Issues
 
 * A **rule** is the equivalent of a general success criterion, it has a code made of three numbers (the principle, the guideline and the criterion)
-* An **issue** is a rule broken by a web page in specific locations
+* An **issue** is a rule broken by a web page in a specific location on that page
 
-Issues are first detected (manually or, automatically by an engine), then assessed and assigned to a role, then resolved.
+Issues are first **detected** (manually or, automatically by an engine), **reported** (manually, semi- or fully-automatically), then **assessed** and **assigned** to a role, then **resolved**.
 
 The **resolution** of an issue indicate how it has been handled:
 * **TODO**: the issue has been reported, it needs to be assigned, assessed or addressed
@@ -38,13 +38,13 @@ An **evaluation** is the automated detection of issues by one or more engines on
 
 An evaluation never removes issues. It only adds new issues or mark existing ones as open or closed.
 
-## Adding SiteImprove issues
+# Adding SiteImprove issues
 
-Webval has some limited semi-automated support for SiteImprove. It is possible to import all groups of issues (not actual occurrences on a page) from SiteImprove browser plugin panel into Webval issue list. There is a loss of granularity, as you won't see HTML snippets and Selectors to specific occurrences of the issue in the webpage. Instead you'll see a summary of the problem, listed under a WCAG rule.
+Webval has some limited semi-automated support for SiteImprove. It is possible to import all **groups** of issues (not actual **occurrences** on a page) from SiteImprove browser plugin panel into Webval issue list. There is a loss of granularity, as you won't see HTML snippets and Selectors to specific occurrences of the issue in the webpage. Instead you'll see a summary of the problem, listed under a WCAG rule. That summary may refer to multiple occurrences on your web page.
 
 In that sense Webval doesn't replace manual interaction with SiteImprove plugin. It mainly helps you save significant amount of time by not reporting manually all the issues into Webval.
 
-### How to add SiteImprove issues into Webval?
+## How to add SiteImprove issues into Webval?
 
 1. Run SiteImprove on one of the web pages registered with Webval (e.g. the home page of your site)
 2. Copy the content of the whole SiteImprove side panel into your clipboard (on my computer I just click once on the right of the "SiteImprove" heading at the top, then CTRL-a, CTRL-c (or COMMAND on a mac instead of CTRL)). The entire content of the panel should be highlighted.
