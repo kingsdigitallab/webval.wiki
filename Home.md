@@ -40,7 +40,7 @@ An evaluation never removes issues. It only adds new issues or mark existing one
 
 # Adding SiteImprove issues
 
-**Please ensure your SiteImprove Accessibility Checker browser extension is recent** as the legacy extension is no longer available for download or maintained.
+**Please ensure your SiteImprove Accessibility Checker browser extension is recent** as the old, legacy extension is no longer available for download or maintained. If in doubt, uninstall and install it again.
 
 Webval has some limited semi-automated support for SiteImprove. It is possible to import all **groups** of issues (not actual **occurrences** on a page) from SiteImprove browser plugin panel into Webval issue list. There is a loss of granularity, as you won't see HTML snippets and Selectors to specific occurrences of the issue in the webpage. Instead you'll see a summary of the problem, listed under a WCAG rule. That summary may refer to multiple occurrences on your web page.
 
