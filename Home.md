@@ -40,6 +40,8 @@ An evaluation never removes issues. It only adds new issues or mark existing one
 
 # Adding SiteImprove issues
 
+**Please ensure your SiteImprove Accessibility Checker browser extension is recent** as the legacy extension is no longer available for download or maintained.
+
 Webval has some limited semi-automated support for SiteImprove. It is possible to import all **groups** of issues (not actual **occurrences** on a page) from SiteImprove browser plugin panel into Webval issue list. There is a loss of granularity, as you won't see HTML snippets and Selectors to specific occurrences of the issue in the webpage. Instead you'll see a summary of the problem, listed under a WCAG rule. That summary may refer to multiple occurrences on your web page.
 
 In that sense Webval doesn't replace manual interaction with SiteImprove plugin. It mainly helps you save significant amount of time by not reporting manually all the issues into Webval.
@@ -52,9 +54,9 @@ In that sense Webval doesn't replace manual interaction with SiteImprove plugin.
 4. Select the correct webpath in that form
 5. Click 'Add issues'
 
-![image](https://user-images.githubusercontent.com/3778106/191961404-46de90ce-6d20-4bf9-8a48-acda47ce8e52.png)
+![image](https://user-images.githubusercontent.com/3778106/192142176-a114ecab-d5c0-4d64-8e8d-bd6be206a645.png)
 
-![image](https://user-images.githubusercontent.com/3778106/191961570-e7998334-0275-4923-b404-d9376605c6d7.png)
+![image](https://user-images.githubusercontent.com/3778106/192142214-fc1c8229-ae02-4a5c-943d-1af94570de9b.png)
 
 Webval will add the issues to the list. 
 * If an issue wasn't already in the list, it marks it as 'Todo'
