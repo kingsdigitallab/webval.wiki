@@ -50,7 +50,7 @@ An **automated evaluation** is the detection of issues by one or more engines on
 
 An automated evaluation never removes issues. It only adds new issues or mark existing ones as Fixed or Todo.
 
-# Adding SiteImprove issues
+# Recording SiteImprove issues
 
 **Please ensure your SiteImprove Accessibility Checker browser extension is recent** as the old, legacy extension is no longer available for download or maintained. If in doubt, uninstall and install it again.
 
