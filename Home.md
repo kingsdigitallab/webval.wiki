@@ -24,7 +24,7 @@ The **resolution** of an issue indicates how it has been handled:
 
 Note:
 * only Webval can set an (automated) issue to 'Fixed'
-* please make sure you use addressed (as opposed to Won't) for inaccurately recorded issues
+* please make sure you use 'Addressed' (as opposed to Won't) for inaccurately recorded issues
 
 An issue is either:
 * **Open** = todo, in progress or addressed (if automated)
